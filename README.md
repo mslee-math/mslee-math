@@ -17,4 +17,4 @@ This GitHub hosts code accompanying my research papers.
 | Paper | Venue | Code |
 |---|---|---|
 | A Theory-guided Weighted $L^2$ Loss for solving the BGK model via Physics-informed neural networks | [arXiv:2604.04971](https://arxiv.org/abs/2604.04971) | _coming soon_ |
-| When and why can integral constraints improve the accuracy of physics-informed neural networks? | [arXiv:2611.25515](https://arxiv.org/abs/2611.25515) | _coming soon_ |
+| When and why can integral constraints improve the accuracy of physics-informed neural networks? | [arXiv:2611.25515](https://arxiv.org/abs/2611.25515) | [GitHub](https://github.com/mslee-math/When-and-why-can-integral-constraints-improve-the-accuracy-of-physics-informed-neural-networks) |
