@@ -16,13 +16,5 @@ This GitHub hosts code accompanying my research papers.
 
 | Paper | Venue | Code |
 |---|---|---|
+| A Theory-guided Weighted $L^2$ Loss for solving the BGK model via Physics-informed neural networks | [arXiv:2604.04971](https://arxiv.org/abs/2604.04971) | _coming soon_ |
 | When and why can integral constraints improve the accuracy of physics-informed neural networks? | [arXiv:2611.25515](https://arxiv.org/abs/2611.25515) | _coming soon_ |
-
-## 📄 Selected Publications
-
-- Lee, M.-S., Yun, T., Hong, Y., and Kim, N. *Spectral coefficient learning via operator networks for inverse problems of parametric partial differential equations.* Engineering Applications of Artificial Intelligence (2026)
-- Cho, S.-Y., Hwang, B.-H., Lee, M.-S., and Yun, S.-B. *Relativistic BGK model for reactive gas mixtures.* Kinetic and Related Models (2026)
-- Lee, M.-S., Oh, J., Lee, D.-C., Lee, K., Park, S., and Hong, Y. *Forward and Inverse Simulation of Pseudo-Two-Dimensional Model of Lithium-Ion Batteries Using Neural Networks.* CMAME (2025)
-- Hwang, B.-H., Lee, M.-S., and Yun, S.-B. *Relativistic BGK model for gas mixture.* Journal of Statistical Physics (2024)
-
-Full list: [sites.google.com/view/mslee2/research](https://sites.google.com/view/mslee2/research)
