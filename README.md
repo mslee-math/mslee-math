@@ -1,16 +1,16 @@
 # Hi, I'm Myeong-Su Lee (이명수) 👋
 
-Postdoctoral researcher in mathematics at **Seoul National University**.
+Assistant Professor in the Department of Mathematics at **Jeonbuk National University**.
 This GitHub hosts code accompanying my research papers.
 
 [![Homepage](https://img.shields.io/badge/Homepage-mslee2-4285F4?logo=googlechrome&logoColor=white)](https://sites.google.com/view/mslee2)
-[![Email](https://img.shields.io/badge/Email-msl3573%40snu.ac.kr-D14836?logo=gmail&logoColor=white)](mailto:msl3573@snu.ac.kr)
+[![Email](https://img.shields.io/badge/Email-msl3573%40jbnu.ac.kr-D14836?logo=gmail&logoColor=white)](mailto:msl3573@jbnu.ac.kr)
 
 ## 🔬 Research Interests
 
-- **Scientific Machine Learning**: deep learning-based methods for PDEs (Physics-Informed Neural Networks, Neural Operators)
-- **Kinetic Theory**: mathematical analysis and modeling of kinetic equations (Boltzmann equation, BGK-type models)
-- **Optimization Theory**: analysis of optimization algorithms, from classical convex frameworks to deep learning
+- **AI for Science & Engineering**: scientific machine learning methods, such as physics-informed neural networks (PINNs) and operator learning, for real-world physical problems
+- **Math for AI**: mathematical foundations of scientific machine learning, building on PDE theory and analysis
+- **Mathematical Study of Kinetic Equations**: modeling, analysis, and computation of systems of many interacting particles (Boltzmann equation, BGK-type models)
 
 ## 💻 Code for Papers
 
